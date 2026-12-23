@@ -1,0 +1,6 @@
+{
+  "name": "FormFlow Local",
+  "description": "Privacy-first, 100% on-device form autofill vault and automatic exam document image resizer for Indian competitive exams and government portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
